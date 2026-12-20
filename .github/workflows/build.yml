@@ -33,7 +33,7 @@ jobs:
           name: Artifacts
           path: |
             common/build/libs/*.jar
-            datagen/build/libs/*.jar
             fabric/build/libs/*.jar
             forge/build/libs/*.jar
             neoforge/build/libs/*.jar
+            datagen*/build/libs/*.jar
